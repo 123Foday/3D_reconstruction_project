@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="3D_reconstruction_project/3D_reconstruction_project.vcxproj" Id="e96aad5e-22d1-4dc4-bf5e-042c944f9edd" />
+</Solution>
